@@ -6,7 +6,7 @@ export function Certifications() {
   return (
     <section className="scroll-mt-20 py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
-        <SectionHeader eyebrow="Leadership & Development" title="Certifications" />
+        <SectionHeader eyebrow="Leadership & Development" title="Certifications & Honors" />
         <ul className="grid gap-3 sm:grid-cols-2">
           {certifications.map((c) => (
             <li

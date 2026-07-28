@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Github, Linkedin, Mail, Phone, Sparkles } from "lucide-react";
+import { ArrowRight, FileText, Github, Linkedin, Mail, Phone, Sparkles } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { profile } from "@/lib/portfolio-data";
@@ -43,8 +43,8 @@ export function Hero() {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="w-full min-[430px]:w-auto">
-                <a href={profile.resumeUrl} download>
-                  <Download className="mr-1 h-4 w-4" /> Download Resume
+                <a href={profile.resumeUrl} target="_blank" rel="noreferrer">
+                  <FileText className="mr-1 h-4 w-4" /> View Resume
                 </a>
               </Button>
               <Button asChild size="lg" variant="ghost" className="w-full min-[430px]:w-auto">
@@ -98,7 +98,7 @@ export function Hero() {
               />
               <div className="h-56 w-56 overflow-hidden rounded-full border border-border bg-card ring-4 ring-brand/20 min-[380px]:h-64 min-[380px]:w-64 sm:h-72 sm:w-72 md:h-80 md:w-80">
                 <img
-                  src="/images/Nirajan.jpg"
+                  src={profile.imageUrl}
                   alt={`Portrait of ${profile.name}`}
                   className="h-full w-full object-cover"
                 />

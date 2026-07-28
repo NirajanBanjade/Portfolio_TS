@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Download, Menu, Sparkles } from "lucide-react";
+import { FileText, Menu, Sparkles } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
@@ -47,8 +47,8 @@ export function Nav() {
             </Link>
           </Button>
           <Button asChild size="sm" variant="outline">
-            <a href={profile.resumeUrl} download>
-              <Download className="mr-1 h-4 w-4" /> Resume
+            <a href={profile.resumeUrl} target="_blank" rel="noreferrer">
+              <FileText className="mr-1 h-4 w-4" /> Resume
             </a>
           </Button>
           <Button asChild size="sm" className="bg-brand text-brand-foreground hover:bg-brand/90">
@@ -84,11 +84,12 @@ export function Nav() {
               </Link>
               <a
                 href={profile.resumeUrl}
-                download
+                target="_blank"
+                rel="noreferrer"
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex items-center gap-2 rounded-md border border-border px-3 py-3 text-base font-medium text-foreground hover:bg-accent"
               >
-                <Download className="h-4 w-4" /> Download Resume
+                <FileText className="h-4 w-4" /> View Resume
               </a>
             </div>
           </SheetContent>

@@ -10,7 +10,8 @@ I’m interested in applied AI, agentic systems, AI infrastructure, backend engi
   email: "nirajanbanjade321@gmail.com",
   linkedin: "https://www.linkedin.com/",
   github: "https://github.com/",
-  resumeUrl: "/resume.pdf",
+  imageUrl: "https://lh3.googleusercontent.com/d/1j2Aj-AKelj4gQKHBC66Q8CXtm67KIcG2",
+  resumeUrl: "https://drive.google.com/file/d/1f7LQbNkm33xbAWifuK7oipPlS02I-grd/view?usp=sharing",
 };
 
 export const education = {
@@ -163,7 +164,6 @@ export const projects = [
       "Uses distributed processing and LLM-based generation to produce instruction, answer, context, keyword, and source fields at scale.",
     ],
     codeUrl: "Not published yet",
-    demoUrl: "#",
   },
   {
     name: "ClosR",
@@ -175,8 +175,7 @@ export const projects = [
       "Secure invite-only access using apartment codes, email verification, JWT authentication, and bcrypt.",
       "Role-based admin tools for managing residents, community spaces, invite codes, and building announcements.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/shibbirTXST/4398_closR",
   },
   {
     name: "BookHive",
@@ -188,8 +187,7 @@ export const projects = [
       "Interest-based reading groups where users can discuss books, share opinions, and engage with other readers.",
       "Secure group permissions and an optimized MongoDB model supporting user profiles, discussions, and growing communities.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Bookhive",
   },
   {
     name: "Morse Code Decoder",
@@ -201,8 +199,7 @@ export const projects = [
       "Adaptive timing and dynamic thresholding for accurate dot-and-dash detection under changing lighting conditions.",
       "Automatic region-of-interest detection supporting both real-time webcam streams and offline video processing.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Morse_code_Comp_vision",
   },
   {
     name: "Real-Time Yelp Analytics",
@@ -214,8 +211,7 @@ export const projects = [
       "Real-time streaming pipeline that processes large Yelp datasets and stores searchable review data across MongoDB and Elasticsearch.",
       "Interactive dashboards and automated anomaly detection for monitoring ratings, activity patterns, and operational trends.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Learning_kafka",
   },
   {
     name: "Xstack",
@@ -227,8 +223,7 @@ export const projects = [
       "Automatically saves copied text in a searchable clipboard stack so important snippets are not lost.",
       "Prevents duplicate entries while preserving source information for better organization and traceability.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Xstack",
   },
   {
     name: "Kwizzy",
@@ -240,8 +235,7 @@ export const projects = [
       "Generates personalized quizzes in real time using LLM integration through the Gemini API.",
       "Tracks user performance and progress to provide dynamic feedback and learning analytics.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Kwizzy",
   },
   {
     name: "Library Management System",
@@ -253,8 +247,7 @@ export const projects = [
       "Real-time book inventory and borrowing workflows with separate permissions for library users and administrators.",
       "AWS-deployed REST architecture supporting secure authentication and reliable CRUD operations across library records.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/Library-Management",
   },
   {
     name: "Nstore",
@@ -266,16 +259,19 @@ export const projects = [
       "Secure user authentication and a database-backed catalog containing more than 20 products.",
       "Responsive shopping interface optimized for mobile, tablet, and desktop devices.",
     ],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "https://github.com/NirajanBanjade/E-commerce-Website",
   },
 ];
 
 export const certifications = [
+  "Bronze Medal - ICPC Programming Contest Texas-Mexico (2023–2024)",
+  "Academic Excellence Award (2024)",
+  "Student Government Scholar (2023 & 2026)",
+  "President's List (2024)",
+  "Dean's List (Every Semester)",
   "Oak Ridge Computing Academy (ORCA) — HPC Systems Administration Training",
-  "NVIDIA — Building AI Agents with Multimodal Models",
-  "AWS Solutions Architect (in progress)",
-  "CodePath — AI Engineering",
+  "NVIDIA - Building AI Agents with Multimodal Models",
+  "CodePath - AI Engineering",
 ];
 
 export const nav = [

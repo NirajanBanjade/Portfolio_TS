@@ -55,13 +55,6 @@ export function Contact() {
             </a>
           </div>
         </div>
-
-        <footer className="mt-10 flex flex-col gap-2 text-center text-xs text-muted-foreground sm:mt-12 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:text-left">
-          <span>
-            © {new Date().getFullYear()} {profile.name}. All rights reserved.
-          </span>
-          <span>Built with TanStack Start · Tailwind CSS</span>
-        </footer>
       </div>
     </section>
   );

@@ -45,3 +45,7 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Personal portfolio files hosted externally
+public/images/Nirajan.jpg
+public/resume.pdf
