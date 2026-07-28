@@ -49,3 +49,4 @@ lerna-debug.log*
 # Personal portfolio files hosted externally
 public/images/Nirajan.jpg
 public/resume.pdf
+.vercel

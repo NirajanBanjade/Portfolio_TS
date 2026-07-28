@@ -13,7 +13,15 @@ export default defineConfig(({ command }) => ({
       // Use the custom SSR error wrapper instead of TanStack Start's default entry.
       server: { entry: "server" },
     }),
-    ...(command === "build" ? [nitro({ defaultPreset: "cloudflare-module" })] : []),
+    ...(command === "build"
+      ? [
+          nitro({
+            defaultPreset: process.env.VERCEL
+              ? "vercel"
+              : "cloudflare-module",
+          }),
+        ]
+      : []),
     react(),
   ],
   css: {

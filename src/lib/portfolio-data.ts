@@ -193,7 +193,7 @@ export const projects = [
     name: "Morse Code Decoder",
     tagline: "Vision-Based Signal Decoder",
     purpose:
-      "Built for users who need to decode light-based Morse code signals from live cameras or recorded videos.",
+      "Built for emergency situation and defense purpose, for decoding morse code.",
     stack: ["Python", "OpenCV", "Computer Vision", "NumPy"],
     features: [
       "Adaptive timing and dynamic thresholding for accurate dot-and-dash detection under changing lighting conditions.",
