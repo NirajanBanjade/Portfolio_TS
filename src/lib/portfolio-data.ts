@@ -86,8 +86,9 @@ export const experience = [
 export const skillGroups = [
   {
     name: "Programming Languages",
-    skills: ["Python", "C++", "C#", "Java", "JavaScript", "SQL"],
+    skills: ["Python", "C/C++", "C#", "Java", "JavaScript", "SQL", "HTML/CSS"],
   },
+
   {
     name: "Software Development & Frameworks",
     skills: [
@@ -101,15 +102,30 @@ export const skillGroups = [
       "Workflow Development",
     ],
   },
+
   {
     name: "Databases & Data Management",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "Supabase", "Database Design", "Query Development"],
+    skills: [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Supabase",
+      "Cloudflare D1",
+      "Database Design",
+      "Query Development",
+    ],
   },
+
   {
     name: "Cloud, DevOps & Development Tools",
     skills: [
       "AWS (EC2, S3, Lambda)",
+      "Cloudflare Workers",
+      "Cloudflare Durable Objects",
+      "Cloudflare Queues",
+      "Cloudflare Turnstile",
       "Docker",
+      "Kubernetes",
       "CI/CD",
       "Git",
       "GitHub",
@@ -119,6 +135,7 @@ export const skillGroups = [
       "Agile/Scrum",
     ],
   },
+
   {
     name: "Systems & Data Engineering",
     skills: [
@@ -129,16 +146,18 @@ export const skillGroups = [
       "Spark",
       "Event-Driven Data Pipelines",
       "Multi-Node and Multi-GPU Computing",
+      "Slurm"
     ],
   },
+
   {
     name: "AI/ML & LLM Infrastructure",
     skills: [
       "Retrieval-Augmented Generation (RAG)",
-      "LLM Fine-Tuning (PEFT, LoRA)",
+      "LLM Fine-Tuning (PEFT, LoRA/QLoRA)",
       "vLLM",
       "Agentic Workflows (CrewAI, n8n)",
-      "LLM Evaluation",
+      "LLM Evals",
       "Vector Databases",
     ],
   },
@@ -153,6 +172,31 @@ export const interests = [
   "Competitive Programming",
 ];
 export const projects = [
+
+{
+  name: "BlockShield",
+  tagline: "Serverless API Security Gateway",
+  purpose:
+    "Built to protect public APIs and backend services by authenticating, validating, rate-limiting, and monitoring requests at Cloudflare’s edge.",
+  stack: ["Cloudflare Workers", "JavaScript", "D1", "Queues", "Durable Objects", "Turnstile"],
+  features: [
+    "Protects APIs with API-key authentication, HMAC-SHA256 request signing, timestamp validation, bot protection, and distributed rate limiting.",
+    "Provides scalable edge security with asynchronous event logging and serverless data persistence.",
+  ],
+  codeUrl: "https://github.com/NirajanBanjade/BlockShield",
+},
+{
+  name: "Credit Card Fraud Detection",
+  tagline: "Machine Learning-Based Fraud Analysis",
+  purpose:
+    "Built to identify fraudulent credit card transactions by analyzing transaction patterns and comparing supervised and unsupervised machine-learning models.",
+  stack: ["Python", "Pandas", "Scikit-learn", "Matplotlib", "Seaborn", "Jupyter Notebook"],
+  features: [
+    "Detects fraudulent transactions using Isolation Forest, Local Outlier Factor, One-Class SVM, and a class-balanced Random Forest classifier.",
+    "Provides transaction preprocessing, exploratory visualizations, correlation analysis, and model evaluation through confusion matrices and classification reports.",
+  ],
+  codeUrl: "https://github.com/NirajanBanjade/credit_card_fraud_detection",
+},
   {
     name: "Agentic Dataset Generator",
     tagline: "Large-Scale Academic Data Generation",
